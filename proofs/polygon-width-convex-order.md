@@ -14,7 +14,7 @@ $$
 Z\preceq_{\mathrm{cx}}W_K\preceq_{\mathrm{cx}}S.
 $$
 
-The lower bound is attained in distribution exactly when the difference body $K-K=\{x-y:x,y\in K\}$ is a regular $2n$-gon. The upper law is attained in the limit by flattening polygons to a segment.
+The lower bound is attained in distribution exactly when the difference body $`K-K=\{x-y:x,y\in K\}`$ is a regular $2n$-gon. The upper law is attained in the limit by flattening polygons to a segment.
 
 ### Mean and upper bound
 
@@ -31,9 +31,9 @@ The right-hand side of the width formula is a weighted average of $(P/2)|\cos(\t
 
 For a random variable $X$ on the circle, let
 
-$$
+```math
 H_X(p)=\sup_{\mathbb P(A)=p}\mathbb E[X\,\mathbf 1_A],\qquad 0\le p\le1.
-$$
+```
 
 This is the contribution to the mean from the largest fraction $p$ of the values. In each normal cone of the regular $2n$-gon, the support function is $\rho\cos t$ for $-s_\star\le t\le s_\star$. Its largest fraction $p$ comes from $|t|\le ps_\star$ in each cone. Hence
 
@@ -56,9 +56,9 @@ $$
 
 Pad the list of $s_i$ with zeros to get $2n$ entries. Since $r(0)=0$ and $r(s_\star)=ps_\star$, Jensen's inequality gives
 
-$$
+```math
 \sum_i r(s_i)\le 2n\,r\!\left(\frac{\pi}{2n}\right)=\pi p.
-$$
+```
 
 The selected intervals have total angle at most $2\pi p$. Enlarge the selection to that angle. Width is positive in every direction, so this gives $H_{W_K}(p)\ge\nu\mu=H_Z(p)$, with strict inequality if the selected angle was smaller. The same inequality holds at $p=0,1$ by the common mean.
 
@@ -68,7 +68,7 @@ $$
 \mathbb E[(X-z)_+]=\sup_{0\le p\le1}\bigl(H_X(p)-pz\bigr).
 $$
 
-The event $\{X>z\}$ attains the unrestricted maximum over sets, which proves the identity. Thus the expected positive part for $W_K$ is at least that for $Z$ at every threshold. A convex piecewise-linear function is a sum of an affine function and nonnegative multiples of these positive-part functions. Convex piecewise-linear interpolants converge uniformly on a compact interval to any finite convex function there. Since the laws here are bounded and have the same mean, this proves $Z\preceq_{\mathrm{cx}}W_K$.
+The event $`\{X>z\}`$ attains the unrestricted maximum over sets, which proves the identity. Thus the expected positive part for $W_K$ is at least that for $Z$ at every threshold. A convex piecewise-linear function is a sum of an affine function and nonnegative multiples of these positive-part functions. Convex piecewise-linear interpolants converge uniformly on a compact interval to any finite convex function there. Since the laws here are bounded and have the same mean, this proves $Z\preceq_{\mathrm{cx}}W_K$.
 
 ### Equality in the lower bound
 
@@ -80,10 +80,10 @@ All boundary points of this union must have the same width. If two had unequal w
 
 Suppose $D$ is regular with $2n$ sides. Its side normals are the disjoint union of the normals from $K$ and $-K$. Each side of $D$ is a translate of a side of just one summand. Up to rotation, the directed edge vectors of $K$ therefore have the form
 
-$$
+```math
 \frac{P}{n}\epsilon_j\zeta^j,\qquad
-\zeta=e^{\mathrm i\pi/n},\quad \epsilon_j\in\{-1,1\},\quad 0\le j<n,
-$$
+\zeta=e^{\mathrm i\pi/n},\quad \epsilon_j\in\{-1,1\},\quad 0\le j\lt n,
+```
 
 using complex coordinates. There is one vector in each opposite pair of directions, and closure requires $\sum_j\epsilon_j\zeta^j=0$. Conversely, any closing set of these vectors gives a convex polygon when the vectors are concatenated in angular order. To see convexity, take the signed distance to the line of one directed edge. Along the rest of the boundary it increases as long as the subsequent edges turn by less than $\pi$ from that edge, then decreases back to zero. No other edge is parallel to this edge, so the other vertices stay strictly on its left. Each edge thus supports the polygon. The two summands $K$ and $-K$ supply the $2n$ equally spaced and equally long edges of a regular difference body.
 
@@ -95,20 +95,20 @@ $$
 \left(\sum_{k=0}^{d-1}(-\zeta^m)^k\right)=0,
 $$
 
-because $-\zeta^m$ is a nontrivial $d$th root of unity. If $n$ is a power of two, the minimal polynomial of $\zeta$ is $x^n+1$. Indeed, after translating $x$ by 1, the constant term is 2 and all the intermediate coefficients are even, so Eisenstein's criterion applies. A sum with coefficients $\epsilon_j$ has smaller degree and cannot vanish at $\zeta$. In that case $H_{W_K}(p)>H_Z(p)$ for every $0<p<1$.
+because $-\zeta^m$ is a nontrivial $`d`$th root of unity. If $n$ is a power of two, the minimal polynomial of $\zeta$ is $x^n+1$. Indeed, after translating $x$ by 1, the constant term is 2 and all the intermediate coefficients are even, so Eisenstein's criterion applies. A sum with coefficients $\epsilon_j$ has smaller degree and cannot vanish at $\zeta$. In that case $H_{W_K}(p)>H_Z(p)$ for every $0<p<1$.
 
 Akiyama and Kamae give this edge-vector characterization and identify its realizations as the Reinhardt polygons. For $n=3$ it gives the equilateral triangle, whose difference body is a regular hexagon of radius $P/3$. For all $n$ with an odd divisor greater than one, the known minimum variance follows by choosing $\varphi(x)=x^2$. Integrating $\rho^2\cos^2 t$ gives
 
-$$
-\frac{\operatorname{Var}(Z)}{\mu^2}
+```math
+\frac{\mathrm{Var}(Z)}{\mu^2}
 =\frac{s_\star\cot s_\star}{2}+\frac{s_\star^2}{2\sin^2s_\star}-1.
-$$
+```
 
 The square root is the minimum relative standard deviation in their result. Their paper poses the sharp variance problem for powers of two. [Akiyama and Kamae, *Discrete & Computational Geometry* 71 (2024), 1403–1428](https://link.springer.com/article/10.1007/s00454-023-00545-6) · [Preprint, §5 and §7](https://arxiv.org/html/2201.06736v1#S5) · [Hare and Mossinghoff, *Sporadic Reinhardt polygons*](https://arxiv.org/abs/1203.4107)
 
 ## Necessary conditions for a least width law
 
-Write $d(K)=\max_\theta w_K(\theta)$ and $b(K)=\min_\theta w_K(\theta)$. The maximum width equals the diameter, as the direction of a longest chord attains it. If $W_K\preceq_{\mathrm{cx}}W_Q$, apply this comparison to $(x-d(Q))_+$ and $(b(Q)-x)_+$. Both expectations are zero for $W_Q$, so $d(K)\le d(Q)$ and $b(K)\ge b(Q)$. Indeed, continuity of $w_K$ would turn a violation in one direction into a violation on a set of positive measure. A least width law at fixed perimeter would therefore have to minimize diameter and maximize minimum width.
+Write $d(K)=\max_\theta w_K(\theta)$ and $b(K)=\min_\theta w_K(\theta)$. The maximum width equals the diameter, as the direction of a longest chord attains it. If $W_K\preceq_{\mathrm{cx}}W_Q$, apply this comparison to $`(x-d(Q))_+`$ and $`(b(Q)-x)_+`$. Both expectations are zero for $W_Q$, so $d(K)\le d(Q)$ and $b(K)\ge b(Q)$. Indeed, continuity of $w_K$ would turn a violation in one direction into a violation on a set of positive measure. A least width law at fixed perimeter would therefore have to minimize diameter and maximize minimum width.
 
 ### Quadrilaterals
 
@@ -138,9 +138,9 @@ For each edge put $e_i=v_{i+1}-v_i$ and $\Delta_{ij}=\det(e_i,v_j-v_i)$, with in
 | Quantity | $i=0$ | $i=1$ | $i=4$ | $i=5$ |
 | --- | ---: | ---: | ---: | ---: |
 | $A:\ \lVert e_i\rVert^2$ | 205 | 205 | 149 | 149 |
-| $A:\ \min'_j\Delta_{ij}$ | 128 | 84 | 51 | 51 |
+| $`A:\ \min'_j\Delta_{ij}`$ | 128 | 84 | 51 | 51 |
 | $B:\ \lVert e_i\rVert^2$ | 17 | 17 | 13 | 13 |
-| $B:\ \min'_j\Delta_{ij}$ | 11 | 8 | 5 | 5 |
+| $`B:\ \min'_j\Delta_{ij}`$ | 11 | 8 | 5 | 5 |
 | $B:\ \max_j\Delta_{ij}$ | 40 | 40 | 35 | 35 |
 
 The positive minima show that every vertex off an edge lies strictly to its left. Thus each list is the boundary of a convex octagon. The diameter is attained between vertices, since the distance to any fixed point is convex. For $A$, the largest squared distance from each successive vertex to the others is $1157,1157,1156,1157,1157,1152,1157,1152$. It follows that
