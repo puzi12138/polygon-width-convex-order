@@ -1,5 +1,7 @@
 # Diameter and least width at fixed perimeter for hexadecagons
 
+**English** · [简体中文](hexadecagon-endpoint-certificate.zh-CN.md) · [Repository home](../README.md)
+
 No fixed-perimeter convex hexadecagon simultaneously minimizes diameter and maximizes least width. Every convex hexadecagon of unit diameter and perimeter exceeding $3.13654$ has least width divided by perimeter less than $0.317284$. Two integer polygons supply strict comparison values, and a finite check of $2^{15}$ sign sequences certifies the separating bound.
 
 Write $L_0=3.13654$, $B_0=0.317284$, $\theta=\pi/16$, and $\varepsilon=1/4000$. Let $K$ be a convex hexadecagon of unit diameter, perimeter $L=L(K)>L_0$, and least width $b=b(K)$.
