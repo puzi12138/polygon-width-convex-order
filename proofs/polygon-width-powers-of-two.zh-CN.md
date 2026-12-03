@@ -26,11 +26,13 @@ $$
 
 方向按模 $\pi$ 计，对顶点成对出现。其法锥将长度为 $\pi$ 的方向圆分为 $m$ 段，半角为 $s_i\in(0,\pi/2)$，$`\sum_i s_i=\pi/2`$。在每段自己的中央坐标 $t$ 下，宽度等于 $a_i\cos t+c_i\sin t$，其中 $a_i$ 是相应顶点在锥中线上的投影，因此 $a_i\le d(K)$。投影宽度等于各边绝对投影之和的一半，所以 $`\int_0^\pi w_K(\theta)\,d\theta=L(K)`$。积分及 Jensen 不等式给出
 
+**(1)**
+
 $$
  L(K)=2\sum_i a_i\sin s_i
  \ \le\ 2d(K)\sum_i\sin s_i
  \ \le\ d(K)U_m,\qquad
- U_m:=2m\sin\frac{\pi}{2m}.                                      \tag{1}
+ U_m:=2m\sin\frac{\pi}{2m}.
 $$
 
 $U_m$ 随 $m$ 严格增加，因为 $\sin x/x$ 在 $(0,\pi/2)$ 上严格下降。**式 (1) 取等当且仅当 $D$ 为正 $2m$ 边形。** 取等时各 $s_i=\pi/(2m)$ 且各 $a_i=d(K)$。由于 $\lVert z_i\rVert\le d(K)$，每个顶点必位于各自锥的中线上并有相同半径。
@@ -45,8 +47,10 @@ $$
 
 将 $M$ 沿该边的外法向移动充分小的正距离得到 $M'$。它仍位于其余各边支撑线的内侧，且到所有旧顶点的距离均小于 $1$。将原边换成 $AM',M'B$ 就多出一个真顶点，保留旧直径，并严格增加周长。共同最优形的直径端点条件因此要求
 
+**(2)**
+
 $$
- \frac{L(K)}{d(K)}>U_{n-1}.                                      \tag{2}
+ \frac{L(K)}{d(K)}>U_{n-1}.
 $$
 
 若 $m<n$，式 (1) 与 (2) 矛盾。所以 $m=n$，$`K`$ 没有平行边。
@@ -57,8 +61,10 @@ $$
 
 这两个相邻法向之间的开弧 $C$ 是 $`K`$ 的一个顶点 $x$ 的完整法锥内部。弧内没有蓝色边法向，所以在整个 $C$ 上，$`K`$ 的投影最小值均在同一个顶点 $y$ 取得。于是
 
+**(3)**
+
 $$
- w_K(\theta)=(x-y)\cdot u(\theta)\qquad(\theta\in C).              \tag{3}
+ w_K(\theta)=(x-y)\cdot u(\theta)\qquad(\theta\in C).
 $$
 
 取以 $C$ 的中线为中心的长度 $\pi$ 的角区间 $I$。宽度以 $\pi$ 为周期，在 $I$ 上取均匀方向等价于在全圆周均匀取向。设 $\Theta$ 服从这个均匀分布，$`W=w_K(\Theta)`$，$`\mu=\mathbb EW=L(K)/\pi`$。在 $I$ 上，$`x`$ 只在 $C$ 内是投影端点，端点平局的有限个方向可略去。原因是 $`x`$ 为投影最小点的方向落在 $C+\pi$ 的闭包内，而这条反向弧在 $I$ 之外。
@@ -74,10 +80,12 @@ $$
 
 这里 $\mathbf1_C$ 表示 $\Theta\in C$。宽度对单顶点运动一致 Lipschitz，故可用支配收敛。缩放到原周长后，宽度为 $\mu W_\varepsilon/\mu_\varepsilon$，其导数为 $\dot W-W\dot\mu/\mu$。共同最优性要求任一可微凸损失沿每个这样的双向变化在零处导数为零，即
 
+**(4)**
+
 ```math
  \mathbb E[f(W)\dot W]=
  \frac{\mathbb E[W f(W)]}{\mu}\,\mathbb E\dot W ,
- \qquad f=\varphi'.                                                \tag{4}
+ \qquad f=\varphi'.
 ```
 
 式 (4) 也可用于 $`\varphi(t)=(t-z)_+`$，此时取 $`f(t)=\mathbf1_{\{t>z\}}`$。每个方向小弧上的宽度是正的正弦、余弦线性组合，因而不恒定，任何固定高度的原像都是有限集，折点对求导没有影响。
@@ -86,18 +94,22 @@ $$
 
 再沿 $v=x-y$ 移动顶点，则 $\dot W=\mathbf1_C W$。对每个实数 $z$，式 (4) 给出
 
+**(5)**
+
 ```math
  \frac{\mathbb E[W\mathbf1_C\mathbf1_{\{W>z\}}]}
       {\mathbb E[W\mathbf1_C]}
  =
- \frac{\mathbb E[W\mathbf1_{\{W>z\}}]}{\mathbb EW}.                \tag{5}
+ \frac{\mathbb E[W\mathbf1_{\{W>z\}}]}{\mathbb EW}.
 ```
 
 两边是两个概率分布的上尾。左边将锥内条件分布按宽度加权，右边将全局分布按同一方式加权。它们在每个阈值相等。由于最小宽度严格为正，将所得公共分布除以宽度变量并重新归一化，就分别恢复了原来的两个分布。因此
 
+**(6)**
+
 ```math
  W\ \stackrel d=\ (W\mid\Theta\in C)
- \ \stackrel d=\ a\cos T,\qquad T\sim\mathrm{Unif}[-s,s].    \tag{6}
+ \ \stackrel d=\ a\cos T,\qquad T\sim\mathrm{Unif}[-s,s].
 ```
 
 宽度的本质上确界是其最大值，故 $a=d(K)$。
@@ -116,10 +128,12 @@ $$
 
 于是 $s=\pi/(2k)$。取式 (6) 的均值，结合 $\mu=L(K)/\pi$，得
 
+**(7)**
+
 ```math
  \frac{L(K)}{d(K)}
  =\pi\,\frac{\sin s}{s}
- =2k\sin\frac{\pi}{2k}=U_k .                                     \tag{7}
+ =2k\sin\frac{\pi}{2k}=U_k .
 ```
 
 式 (2) 与 $U_k$ 的严格单调性迫使 $k=n$。式 (1) 于是取等，故 **$K-K$ 必为正 $2n$ 边形**。

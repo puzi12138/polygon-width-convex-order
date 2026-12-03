@@ -59,18 +59,22 @@ Write $W=W_K$ and $\mu=P/\pi$. The polygon obtained by scaling $K_t$ by $P/P_t$ 
 
 Since $v$ is arbitrary,
 
+**(1)**
+
 ```math
  \int_I f(w_K(\theta))\,u(\theta)\,d\theta
- =\frac{\mathbb E[f(W)W]}{\mu}\int_Iu(\theta)\,d\theta. \tag{1}
+ =\frac{\mathbb E[f(W)W]}{\mu}\int_Iu(\theta)\,d\theta.
 ```
 
 Measure the angle $r$ from the midpoint of $I$, with $-s<r<s$ and $0<s<\pi/2$. In the midpoint frame $u=(\cos r,\sin r)$ and $w_K=a\cos r+c\sin r$. Take $f(x)=x$ in (1), corresponding to the loss $\varphi(x)=x^2/2$. The transverse component gives $`c\int_{-s}^s\sin^2 r\,dr=0`$, so $c=0$, and positivity of width gives $a>0$.
 
 Let $T$ be uniform on $[-s,s]$ and $Y=a\cos T$. The longitudinal component of (1) becomes
 
+**(2)**
+
 $$
  \frac{\mathbb E[f(W)W]}{\mathbb EW}
- =\frac{\mathbb E[f(Y)Y]}{\mathbb EY}. \tag{2}
+ =\frac{\mathbb E[f(Y)Y]}{\mathbb EY}.
 $$
 
 For each real $q$, the loss $`\varphi(x)=\frac12(x-q)_+^2`$ is convex and $`C^1`$, with $`f(x)=(x-q)_+`$. Thus (2) equates all the positive-part expectations of the size-biased laws of $W$ and $Y$, which are the laws obtained by weighting observations in proportion to their value. These functions determine the laws because their right derivatives in $q$ are the negatives of the corresponding tail probabilities. Both random variables are bounded away from zero. Weighting their common size-biased law by $1/x$ and normalizing recovers the original law. Consequently $W$ has the same law as $a\cos T$.
